@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints
+
+# Project Specific (Do not upload large data or models to GitHub)
+data/
+models/
+
+# Ignore everything in outputs EXCEPT the figures directory
+outputs/*
+!outputs/figures/
+
+# OS generated files
+.DS_Store
+Thumbs.db
