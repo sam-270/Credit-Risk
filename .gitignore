@@ -13,13 +13,21 @@ env/
 # Jupyter
 .ipynb_checkpoints
 
-# Project Specific (Do not upload large data or models to GitHub)
-data/
-models/
+# Project Specific: keep only lightweight inference artifacts for cloud deployment
+data/*
+!data/processed/
+data/processed/*
+!data/processed/cleaned_data.csv
 
-# Ignore everything in outputs EXCEPT the figures directory
+models/*
+!models/best_model.pkl
+!models/scaler.pkl
+!models/feature_names.csv
+!models/model_metadata.json
+
 outputs/*
 !outputs/figures/
+!outputs/reports/
 
 # OS generated files
 .DS_Store
