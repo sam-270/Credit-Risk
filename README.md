@@ -10,6 +10,10 @@
 
 **An end-to-end supervised ML pipeline that automates credit card approval decisions with SHAP & LIME model interpretability.**
 
+<br/><br/>
+
+[![🚀 Launch Live Streamlit App](https://img.shields.io/badge/🚀_Launch_Live_Streamlit_App-10B981?style=for-the-badge)](https://sami-credit-risk.streamlit.app/)
+
 </div>
 
 ---
